@@ -1,0 +1,4 @@
+Controller,Peak temperature (°C),Mean temperature (°C),Average total power (W),Energy (J),Thermal violation samples (%),Violation duration (s),Throughput proxy (GHz·workload·s),Thermal margin (°C)
+Open-loop DVFS,44.38021799163838,35.113596937186195,3.2500332667332668,325.023685,0.0,0.0,377.66975,40.61978200836162
+Reactive control,45.18101010354052,38.58864562953695,4.425339060939061,442.5967,0.0,0.0,478.6475,39.81898989645948
+Predictive MPC,40.0,32.4284160413813,2.261903016983017,226.20563399999998,0.0,0.0,287.553,45.0
